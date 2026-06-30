@@ -3,6 +3,7 @@
 
 $appName = "Rational Innovation";
 $year = date("Y");
+$date = date("d/m/Y");
 ?>
 
 <!DOCTYPE html>
@@ -69,6 +70,7 @@ $year = date("Y");
         </a>
 
         <div class="footer">
+            <p><?= $date; ?></p>
             &copy; <?= $year; ?> Rational Innovation. All rights reserved.
         </div>
     </div>
